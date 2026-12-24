@@ -1,16 +1,95 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ZeeshanAhmed92/ZeeshanAhmed92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Zeeshan Ahmed 👋
 
-Here are some ideas to get you started:
+<a href="https://www.linkedin.com/in/zeeshanahmed2015"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=760&lines=AI+Engineer+%7C+Agentic+AI+%26+Multi-Agent+Systems;Speech+AI+in+English%2C+Urdu%2C+Bengali+%2B+22+Indian+languages;Production+AI+on+AWS%2C+GCP+%26+Azure;Open+to+remote+AI+Engineer+roles" alt="Typing intro"/></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://www.linkedin.com/in/zeeshanahmed2015"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:zeeshan.ahmed1179@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://ai-portfolio-showcase-two.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+
+<img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/>
+<img src="https://img.shields.io/badge/Recordings%20analyzed-1M%2B%20%2F%20month-success?style=flat-square" alt="1M+ recordings a month"/>
+<img src="https://img.shields.io/badge/TV%20channels%20recorded-200%2B-orange?style=flat-square" alt="200+ TV channels"/>
+<img src="https://img.shields.io/badge/Languages%20transcribed-24%2B-blueviolet?style=flat-square" alt="24+ languages"/>
+
+</div>
+
+---
+
+### 🧠 About Me
+
+I build **production AI systems end to end**: LLM and audio pipelines, APIs, dashboards and mobile apps, running on AWS, GCP and Azure. I have 6+ years of experience across FinTech, EdTech, media, sales intelligence and cloud.
+
+- 🔭 **Now:** building AI platforms for **Bombay Sweets** that analyze **1M+ field sales visits a month** for ~1,700 sales routes
+- 🎙️ **Speciality:** speech AI at scale in English, Urdu, Bengali and 22 Indian languages
+- 🤖 **Focus:** LLMs, RAG, multi-agent systems, speech and computer vision
+- ⚡ **I own the whole lifecycle:** architecture → models → APIs → Docker deployment → dashboards
+- 📍 Rawalpindi, Pakistan · **open to remote AI Engineer roles and freelance projects**
+
+---
+
+### 🚀 Featured Work
+
+| Project | Impact | Stack |
+|---|---|---|
+| 🛡️ **SalesGuard AI** *(private client work)* | Gemini scores **1M+ Bengali shop-visit recordings a month**; GPS and selfie fraud controls; offline-first app for **~1,700 sales routes** | Flask · MySQL · Gemini · React · React Native · Kotlin BLE |
+| 📺 **[Multilingual TV News Transcription](https://github.com/ZeeshanAhmed92/Hindi_Audio_Transcriptions)** | On-prem multi-GPU speech-to-text in **English + 22 Indian languages**, **~71K segments a day**, real-time keyword alerts | PyTorch · NVIDIA NeMo · PostgreSQL · Flask |
+| 🔎 **[Cross-Lingual Transcript Search](https://github.com/ZeeshanAhmed92/Transcriptions_search_engine)** | English queries find mentions across Indian scripts via embeddings, transliteration and phonetic matching | FAISS · Multilingual Embeddings · Python |
+| 🎥 **[Live TV Recording & Archive](https://github.com/ZeeshanAhmed92/ffmpeg_video_recorder)** | Records **200+ channels 24/7, 120+ at once**, self-healing streams, hourly archives finalized in **~2 s** | FFmpeg · Flask · yt-dlp · HLS |
+| 🎯 **[TV Commercial Detection](https://github.com/ZeeshanAhmed92/Commercials_detection_in_videos)** | "Shazam for TV ads": sub-second ad timing, **50% faster detection**, **10–20× faster** fingerprint lookups | librosa · SciPy · Flask · React |
+| 🏷️ **[Brand Logo Detection](https://github.com/ZeeshanAhmed92/logo_image_detection)** | CNN detects brand logos in broadcast video and reports channel, timestamps and on-screen duration | CNN · OpenCV · FFmpeg · Flask |
+| 🤖 **[Agentic RAG Chatbot](https://github.com/ZeeshanAhmed92/Agentic_AI_Agent)** | Indexes company data for GPT-4 RAG answers; same pattern shipped to enterprise clients with role-based access | LangChain · GPT-4 · FAISS · FastAPI |
+| 🎧 **[Audio SOP Assistant](https://github.com/ZeeshanAhmed92/SOP_Assistant)** | Employees ask SOP questions by voice during their shift and get AI answers | React Native · Flask · JWT · LLMs |
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,flask,fastapi,react,ts,kotlin&perline=8" alt="Languages and frameworks"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,nginx,linux,githubactions&perline=8" alt="Data and DevOps"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=gcp,aws,azure,git,github,vscode&perline=6" alt="Cloud and tools"/>
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **AI & LLMs** | GPT-4 · Gemini · Claude · Llama · Hugging Face · LangChain · LangGraph · CrewAI · RAG · FAISS · LoRA |
+| **Speech & Vision** | NVIDIA NeMo · Whisper · Google STT · Diarization · TTS · OpenCV · CNNs · Audio/Video Fingerprinting · FFmpeg |
+| **Backend** | Flask · FastAPI · REST · WebSockets · SQLAlchemy · Celery · Gunicorn |
+| **Frontend & Mobile** | React · TypeScript · React Native (Expo) · Android (Kotlin) · Streamlit |
+| **Data & BI** | Pandas · NumPy · Scikit-Learn · Power BI · n8n |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZeeshanAhmed92&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeeshanAhmed92&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+</div>
+
+---
+
+### 🎓 Education & Certifications
+
+- 🎓 **BSc Electrical Engineering**, UET Taxila
+- 📊 **DataCamp:** Data Scientist Professional (Python) · Data Analyst (SQL) · Data Analyst (Power BI)
+
+---
+
+<div align="center">
+
+### 🤝 Let's build AI that works in production
+
+**Hiring for an AI Engineer or need an AI product built?** I'd love to talk.
+
+<a href="https://www.linkedin.com/in/zeeshanahmed2015"><img src="https://img.shields.io/badge/Let's%20Talk-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's talk on LinkedIn"/></a>
+
+</div>
