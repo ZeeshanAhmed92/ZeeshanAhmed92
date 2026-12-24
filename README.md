@@ -35,10 +35,10 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 |---|---|---|
 | 🛡️ **SalesGuard AI** *(private client work)* | Gemini scores **1M+ Bengali shop-visit recordings a month**; GPS and selfie fraud controls; offline-first app for **~1,700 sales routes** | Flask · MySQL · Gemini · React · React Native · Kotlin BLE |
 | 📺 **[Multilingual TV News Transcription](https://github.com/ZeeshanAhmed92/Hindi_Audio_Transcriptions)** | On-prem multi-GPU speech-to-text in **English + 22 Indian languages**, **~71K segments a day**, real-time keyword alerts | PyTorch · NVIDIA NeMo · PostgreSQL · Flask |
-| 🔎 **[Cross-Lingual Transcript Search](https://github.com/ZeeshanAhmed92/Transcriptions_search_engine)** | English queries find mentions across Indian scripts via embeddings, transliteration and phonetic matching | FAISS · Multilingual Embeddings · Python |
+| 🔎 **[Cross-Lingual Transcript Search](https://github.com/ZeeshanAhmed92/Transcriptions_search_engine)** | English questions search Hindi TV transcripts: IndicTrans2 translation, hybrid FAISS + BM25 retrieval and reranking | IndicTrans2 · BGE-M3 · FAISS · Flask |
 | 🎥 **[Live TV Recording & Archive](https://github.com/ZeeshanAhmed92/ffmpeg_video_recorder)** | Records **200+ channels 24/7, 120+ at once**, self-healing streams, hourly archives finalized in **~2 s** | FFmpeg · Flask · yt-dlp · HLS |
 | 🎯 **[TV Commercial Detection](https://github.com/ZeeshanAhmed92/Commercials_detection_in_videos)** | "Shazam for TV ads": sub-second ad timing, **50% faster detection**, **10–20× faster** fingerprint lookups | librosa · SciPy · Flask · React |
-| 🏷️ **[Brand Logo Detection](https://github.com/ZeeshanAhmed92/logo_image_detection)** | CNN detects brand logos in broadcast video and reports channel, timestamps and on-screen duration | CNN · OpenCV · FFmpeg · Flask |
+| 🏷️ **[Broadcast Ad & Logo Detection](https://github.com/ZeeshanAhmed92/logo_image_detection)** | Zero-shot CLIP matching finds any on-screen ad from one template image, with start/end times and duration; fp16 GPU pipeline | PyTorch · OpenCLIP · PyAV · OpenCV |
 | 🤖 **[Agentic RAG Chatbot](https://github.com/ZeeshanAhmed92/Agentic_AI_Agent)** | Indexes company data for GPT-4 RAG answers; same pattern shipped to enterprise clients with role-based access | LangChain · GPT-4 · FAISS · FastAPI |
 | 🎧 **[Audio SOP Assistant](https://github.com/ZeeshanAhmed92/SOP_Assistant)** | Employees ask SOP questions by voice during their shift and get AI answers | React Native · Flask · JWT · LLMs |
 
