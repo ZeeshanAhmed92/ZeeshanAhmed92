@@ -38,66 +38,13 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 
 ---
 
-### 🛠️ What I Can Build For You
+### 🔄 How I Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| 1️⃣ Discover | 2️⃣ Prototype | 3️⃣ Build | 4️⃣ Ship | 5️⃣ Support |
+|:---:|:---:|:---:|:---:|:---:|
+| Understand the business problem, data and success metric | Working demo in days to prove the AI approach | Production backend, dashboards and mobile apps | Docker + CI/CD on your cloud, with monitoring | Iterate on real usage, tune prompts and models |
 
-**🤖 AI Agents & Chatbots**<br/>
-Multi-agent systems, RAG chatbots over your documents, SQL bots that answer questions from your database, workflow automation with n8n
-
-</td>
-<td width="50%" valign="top">
-
-**🎙️ Speech-to-Text & Transcription**<br/>
-Multilingual transcription (English, Urdu, Bengali, Hindi + more), speaker diarization, meeting notetakers, searchable transcript archives
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**🗣️ Voice Assistants & TTS**<br/>
-Voice-driven assistants that listen, reason with an LLM and speak back, natural text-to-speech narration and AI avatar videos
-
-</td>
-<td valign="top">
-
-**📊 Call & Audio Analytics**<br/>
-AI scoring of sales calls, interviews and meetings against rubrics, with fraud checks, performance reports and quote-backed evidence
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**🌐 Full-Stack Web Apps**<br/>
-React + TypeScript dashboards and portals on Flask / FastAPI backends with REST APIs, auth, real-time updates and admin panels
-
-</td>
-<td valign="top">
-
-**📱 Mobile Apps**<br/>
-Offline-first React Native apps and native Android (Kotlin) modules, including GPS, camera, audio recording and Bluetooth LE
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**👁️ Computer Vision & Video AI**<br/>
-Logo and ad detection, OCR and document extraction (incl. passports / MRZ), live TV recording and broadcast monitoring
-
-</td>
-<td valign="top">
-
-**📈 Data Analysis & Deployment**<br/>
-Power BI dashboards, data pipelines, and production deployment with Docker, Nginx and CI/CD on AWS, GCP and Azure
-
-</td>
-</tr>
-</table>
+**🏢 Industries delivered for:** Sales Intelligence · Media & Broadcast · EdTech · FinTech · HR · Cloud
 
 ---
 
