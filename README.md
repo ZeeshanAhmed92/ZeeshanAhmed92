@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/zeeshanahmed2015"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:zeeshan.ahmed1179@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://zeeshanahmed92.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+<a href="https://zeeshanahmed92.github.io/Portfolio/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Visit-6E40C9?style=for-the-badge" alt="Portfolio"/></a>
 
 <img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/>
 <img src="https://img.shields.io/badge/Recordings%20analyzed-1M%2B%20%2F%20month-success?style=flat-square" alt="1M+ recordings a month"/>
