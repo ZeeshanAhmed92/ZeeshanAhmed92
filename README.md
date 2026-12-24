@@ -8,8 +8,8 @@
 <a href="mailto:zeeshan.ahmed1179@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://zeeshanahmed92.github.io/Portfolio/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Visit-6E40C9?style=for-the-badge" alt="Portfolio"/></a>
 
-<a href="#"><img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/></a>
-<a href="#"><img src="https://img.shields.io/badge/Languages%20transcribed-24%2B-blueviolet?style=flat-square" alt="24+ languages"/></a>
+<picture><img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/></picture>
+<picture><img src="https://img.shields.io/badge/Languages%20transcribed-24%2B-blueviolet?style=flat-square" alt="24+ languages"/></picture>
 
 </div>
 
