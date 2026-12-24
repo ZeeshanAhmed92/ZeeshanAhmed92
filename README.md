@@ -8,10 +8,8 @@
 <a href="mailto:zeeshan.ahmed1179@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://zeeshanahmed92.github.io/Portfolio/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-Visit-6E40C9?style=for-the-badge" alt="Portfolio"/></a>
 
-<img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/>
-<img src="https://img.shields.io/badge/Recordings%20analyzed-1M%2B%20%2F%20month-success?style=flat-square" alt="1M+ recordings a month"/>
-<img src="https://img.shields.io/badge/TV%20channels%20recorded-200%2B-orange?style=flat-square" alt="200+ TV channels"/>
-<img src="https://img.shields.io/badge/Languages%20transcribed-24%2B-blueviolet?style=flat-square" alt="24+ languages"/>
+<a href="#"><img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Languages%20transcribed-24%2B-blueviolet?style=flat-square" alt="24+ languages"/></a>
 
 </div>
 
@@ -21,7 +19,7 @@
 
 I build **production AI systems end to end**: LLM and audio pipelines, APIs, dashboards and mobile apps, running on AWS, GCP and Azure. I have 6+ years of experience across FinTech, EdTech, media, sales intelligence and cloud.
 
-- 🔭 **Now:** building AI platforms for **Bombay Sweets** that analyze **1M+ field sales visits a month** for ~1,700 sales routes
+- 🔭 **Now:** building AI sales-intelligence platforms for **Bombay Sweets**: SalesGuard AI, Weekly Sales Meeting Audit and Sales Workforce Assessment
 - 🎙️ **Speciality:** speech AI at scale in English, Urdu, Bengali and 22 Indian languages
 - 🤖 **Focus:** LLMs, RAG, multi-agent systems, speech and computer vision
 - ⚡ **I own the whole lifecycle:** architecture → models → APIs → Docker deployment → dashboards
@@ -33,10 +31,12 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 
 | Project | Impact | Stack |
 |---|---|---|
-| 🛡️ **SalesGuard AI** *(private client work)* | Gemini scores **1M+ Bengali shop-visit recordings a month**; GPS and selfie fraud controls; offline-first app for **~1,700 sales routes** | Flask · MySQL · Gemini · React · React Native · Kotlin BLE |
+| 🛡️ **SalesGuard AI** *(private client work)* | Gemini scores **Bengali shop-visit recordings** against each rep's products; GPS, selfie and silent-recording fraud controls; offline-first mobile app for a national sales force | Flask · MySQL · Gemini · React · React Native · Kotlin BLE |
+| 📋 **Weekly Sales Meeting Audit** *(private client work)* | One team meeting recording becomes a **performance & commitment report per sales rep**; scores in-charge training item by item, with the exact quotes behind every finding | Gemini (Vertex AI) · Flask · pandas · Docker |
+| 👥 **Sales Workforce Assessment** *(private client work)* | AI scoring for **hiring, training and field audits**: Bengali interviews, sales calls and voice notes transcribed to English and scored against structured rubrics | Gemini (Vertex AI) · GCS · Google Drive API · Flask |
 | 📺 **[Multilingual TV News Transcription](https://github.com/ZeeshanAhmed92/Hindi_Audio_Transcriptions)** | On-prem multi-GPU speech-to-text in **English + 22 Indian languages**, **~71K segments a day**, real-time keyword alerts | PyTorch · NVIDIA NeMo · PostgreSQL · Flask |
 | 🔎 **[Cross-Lingual Transcript Search](https://github.com/ZeeshanAhmed92/Transcriptions_search_engine)** | English questions search Hindi TV transcripts: IndicTrans2 translation, hybrid FAISS + BM25 retrieval and reranking | IndicTrans2 · BGE-M3 · FAISS · Flask |
-| 🎥 **[Live TV Recording & Archive](https://github.com/ZeeshanAhmed92/ffmpeg_video_recorder)** | Records **200+ channels 24/7, 120+ at once**, self-healing streams, hourly archives finalized in **~2 s** | FFmpeg · Flask · yt-dlp · HLS |
+| 🎥 **[Live TV Recording & Archive](https://github.com/ZeeshanAhmed92/ffmpeg_video_recorder)** | Records **hundreds of TV channels 24/7**, self-healing streams, near-instant hourly archives, HLS playback | FFmpeg · Flask · yt-dlp · HLS |
 | 🎯 **[TV Commercial Detection](https://github.com/ZeeshanAhmed92/Commercials_detection_in_videos)** | "Shazam for TV ads": sub-second ad timing, **50% faster detection**, **10–20× faster** fingerprint lookups | librosa · SciPy · Flask · React |
 | 🏷️ **[Broadcast Ad & Logo Detection](https://github.com/ZeeshanAhmed92/logo_image_detection)** | Zero-shot CLIP matching finds any on-screen ad from one template image, with start/end times and duration; fp16 GPU pipeline | PyTorch · OpenCLIP · PyAV · OpenCV |
 | 🤖 **[Agentic RAG Chatbot](https://github.com/ZeeshanAhmed92/Agentic_AI_Agent)** | Indexes company data for GPT-4 RAG answers; same pattern shipped to enterprise clients with role-based access | LangChain · GPT-4 · FAISS · FastAPI |
