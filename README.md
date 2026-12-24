@@ -10,6 +10,17 @@
 
 <picture><img src="https://img.shields.io/badge/Experience-6%2B%20years-2F81F7?style=flat-square" alt="6+ years"/></picture>
 <picture><img src="https://img.shields.io/badge/Languages%20transcribed-24%2B-blueviolet?style=flat-square" alt="24+ languages"/></picture>
+<br/>
+<picture><img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Agents_%26_RAG-1F6FEB?style=flat-square" alt="AI Agents & RAG"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%99%EF%B8%8F_Speech--to--Text_%26_Transcription-8250DF?style=flat-square" alt="Speech-to-Text & Transcription"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%A3%EF%B8%8F_Voice_Assistants_%26_TTS-BF3989?style=flat-square" alt="Voice Assistants & TTS"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%8A_Call_%26_Audio_Analytics-D1242F?style=flat-square" alt="Call & Audio Analytics"/></picture>
+<br/>
+<picture><img src="https://img.shields.io/badge/%F0%9F%8C%90_Web_Apps-0969DA?style=flat-square" alt="Web Apps"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%B1_Mobile_Apps-1A7F37?style=flat-square" alt="Mobile Apps"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_Computer_Vision-9A6700?style=flat-square" alt="Computer Vision"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%88_Data_Analysis_%26_Power_BI-BC4C00?style=flat-square" alt="Data Analysis & Power BI"/></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%9A%80_Cloud_Deployment-57606A?style=flat-square" alt="Cloud Deployment"/></picture>
 
 </div>
 
