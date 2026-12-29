@@ -62,6 +62,43 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 | 🏷️ **[Broadcast Ad & Logo Detection](https://github.com/ZeeshanAhmed92/logo_image_detection)** | Zero-shot CLIP matching finds any on-screen ad from one template image, with start/end times and duration; fp16 GPU pipeline | PyTorch · OpenCLIP · PyAV · OpenCV |
 | 🤖 **[Agentic RAG Chatbot](https://github.com/ZeeshanAhmed92/Agentic_AI_Agent)** | Indexes company data for GPT-4 RAG answers; same pattern shipped to enterprise clients with role-based access | LangChain · GPT-4 · FAISS · FastAPI |
 | 🎧 **[Audio SOP Assistant](https://github.com/ZeeshanAhmed92/SOP_Assistant)** | Employees ask SOP questions by voice during their shift and get AI answers | React Native · Flask · JWT · LLMs |
+| 🧑‍💼 **Multi-Agent HR Assistant** *(private client work)* | Gives **80+ employees** instant answers on work, leave and onboarding; an orchestrator routes each question to search, RAG, OCR or HR agents | CrewAI · LangChain · GPT-5 · FAISS · Azure |
+| 🎓 **AI Course Content Platform** *(private client work)* | Turns SQE course PDFs into **mind maps, audio lessons and avatar videos** | LLMs · TTS · OCR · Azure |
+| 📈 **Company Data Automation & Reporting** *(private client work)* | Pulls Time Doctor, Jira, GitHub, AWS and Azure data into **executive dashboards** with no manual exports | Python · n8n · Power BI |
+| 🧩 **Agentic Multimodal RAG System** *(personal project)* | One assistant for documents, spreadsheets, images, audio, databases and the web; a verifier agent **checks every sentence against its source** | LangGraph · LlamaIndex · Cohere Embed 4 · FAISS · DuckDB |
+| 📗 **AI Excel Assistant** *(private client work)* | Describe the change in plain English and the app **writes the formula** into one or many sheets | Llama 3.2 · Prompt Engineering |
+| 🧭 **AI Topic Discovery** *(private client work)* | Condensed **650+ interview transcripts (5M+ words)** into 220 clearly named topics | BERTopic · UMAP · HDBSCAN · GPT-4o mini |
+
+### 🖼️ Project Screens
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="images/salesguard-ai.jpg" alt="SalesGuard AI"/><br/><b>SalesGuard AI</b></td>
+<td width="50%" align="center"><img src="images/sales-workforce-assessment.jpg" alt="Sales Workforce Assessment"/><br/><b>Sales Workforce Assessment</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/weekly-sales-meeting-audit.jpg" alt="Weekly Sales Meeting Audit"/><br/><b>Weekly Sales Meeting Audit</b></td>
+<td width="50%" align="center"><img src="images/multilingual-tv-news.jpg" alt="Multilingual TV News Transcription"/><br/><b>Multilingual TV News Transcription</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/live-tv-recording.jpg" alt="Live TV Recording &amp; Archive"/><br/><b>Live TV Recording &amp; Archive</b></td>
+<td width="50%" align="center"><img src="images/tv-commercial-detection.jpg" alt="TV Commercial Detection"/><br/><b>TV Commercial Detection</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/hr-assistant.jpg" alt="Multi-Agent HR Assistant"/><br/><b>Multi-Agent HR Assistant</b></td>
+<td width="50%" align="center"><img src="images/course-content-platform.jpg" alt="AI Course Content Platform"/><br/><b>AI Course Content Platform</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/data-automation.jpg" alt="Company Data Automation &amp; Reporting"/><br/><b>Company Data Automation &amp; Reporting</b></td>
+<td width="50%" align="center"><img src="images/multimodal-rag.jpg" alt="Agentic Multimodal RAG System"/><br/><b>Agentic Multimodal RAG System</b></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/excel-assistant.jpg" alt="AI Excel Assistant"/><br/><b>AI Excel Assistant</b></td>
+<td width="50%" align="center"><img src="images/topic-discovery.jpg" alt="AI Topic Discovery"/><br/><b>AI Topic Discovery</b></td>
+</tr>
+</table>
+
+<sub>Screens use demo data to protect client confidentiality. Visuals are design previews and may differ from the live product. The TV Commercial Detection, RAG and Topic Discovery images show real results, with client names removed.</sub>
 
 ---
 
