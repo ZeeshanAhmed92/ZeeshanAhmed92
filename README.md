@@ -55,10 +55,10 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 | 🛡️ **SalesGuard AI** *(private client work)* | Gemini scores **Bengali shop-visit recordings** against each rep's products; GPS, selfie and silent-recording fraud controls; offline-first mobile app for a national sales force | Flask · MySQL · Gemini · React · React Native · Kotlin BLE |
 | 📋 **Weekly Sales Meeting Audit** *(private client work)* | One team meeting recording becomes a **performance & commitment report per sales rep**; scores in-charge training item by item, with the exact quotes behind every finding | Gemini (Vertex AI) · Flask · pandas · Docker |
 | 👥 **Sales Workforce Assessment** *(private client work)* | AI scoring for **hiring, training and field audits**: Bengali interviews, sales calls and voice notes transcribed to English and scored against structured rubrics | Gemini (Vertex AI) · GCS · Google Drive API · Flask |
-| 📺 **[Multilingual TV News Transcription](https://github.com/ZeeshanAhmed92/Hindi_Audio_Transcriptions)** | On-prem multi-GPU speech-to-text in **English + 22 Indian languages**, **~71K segments a day**, real-time keyword alerts | PyTorch · NVIDIA NeMo · PostgreSQL · Flask |
+| 📺 **Multilingual TV News Transcription** *(private client work)* | On-prem multi-GPU speech-to-text in **English + 22 Indian languages**, **~71K segments a day**, real-time keyword alerts | PyTorch · NVIDIA NeMo · PostgreSQL · Flask |
 | 🔎 **[Cross-Lingual Transcript Search](https://github.com/ZeeshanAhmed92/Transcriptions_search_engine)** | English questions search Hindi TV transcripts: IndicTrans2 translation, hybrid FAISS + BM25 retrieval and reranking | IndicTrans2 · BGE-M3 · FAISS · Flask |
 | 🎥 **[Live TV Recording & Archive](https://github.com/ZeeshanAhmed92/ffmpeg_video_recorder)** | Records **hundreds of TV channels 24/7**, self-healing streams, near-instant hourly archives, HLS playback | FFmpeg · Flask · yt-dlp · HLS |
-| 🎯 **[TV Commercial Detection](https://github.com/ZeeshanAhmed92/Commercials_detection_in_videos)** | "Shazam for TV ads": sub-second ad timing, **50% faster detection**, **10–20× faster** fingerprint lookups | librosa · SciPy · Flask · React |
+| 🎯 **[TV Commercial Detection](https://github.com/ZeeshanAhmed92/Commercials_detection_in_videos)** | "Shazam for TV ads": start and end times for every airing, **50% faster detection**, **10–20× faster** fingerprint lookups | librosa · SciPy · Flask · React |
 | 🏷️ **[Broadcast Ad & Logo Detection](https://github.com/ZeeshanAhmed92/logo_image_detection)** | Zero-shot CLIP matching finds any on-screen ad from one template image, with start/end times and duration; fp16 GPU pipeline | PyTorch · OpenCLIP · PyAV · OpenCV |
 | 🤖 **[Agentic RAG Chatbot](https://github.com/ZeeshanAhmed92/Agentic_AI_Agent)** | Indexes company data for GPT-4 RAG answers; same pattern shipped to enterprise clients with role-based access | LangChain · GPT-4 · FAISS · FastAPI |
 | 🎧 **[Audio SOP Assistant](https://github.com/ZeeshanAhmed92/SOP_Assistant)** | Employees ask SOP questions by voice during their shift and get AI answers | React Native · Flask · JWT · LLMs |
@@ -128,8 +128,8 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ZeeshanAhmed92&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeeshanAhmed92&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZeeshanAhmed92&theme=tokyonight" alt="GitHub stats"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZeeshanAhmed92&theme=tokyonight" alt="Top languages"/>
 
 </div>
 
