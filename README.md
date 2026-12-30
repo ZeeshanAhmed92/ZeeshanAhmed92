@@ -52,7 +52,7 @@ I build **production AI systems end to end**: LLM and audio pipelines, APIs, das
 
 | Project | Impact | Stack |
 |---|---|---|
-| ✅ **AI Compliance Auditor** for [Valecta](https://www.valecta.nl/) *(private client work)* | A team of AI agents checks company policies and records against **9 standards, including ISO 27001, ISO 9001, GDPR and NIST CSF**; every finding carries an exact quote that code verifies, plus the gap and the fix, in PDF and Excel reports | FastAPI · React · LangChain · OpenAI · SQLite |
+| ✅ **AI Compliance Auditor** for [Valecta](https://www.valecta.nl/) *(private client work)* | A team of AI agents checks company policies and records against **9 standards: ISO 27001, 9001, 14001, 45001, 22301, 42001, 20000-1, NIST CSF 2.0 and GDPR**; every finding carries an exact quote that code verifies, plus the gap and the fix, in PDF and Excel reports | FastAPI · React · LangChain · OpenAI · SQLite |
 | 🛡️ **SalesGuard AI** *(private client work)* | Gemini scores **Bengali shop-visit recordings** against each rep's products; GPS, selfie and silent-recording fraud controls; offline-first mobile app for a national sales force | Flask · MySQL · Gemini · React · React Native · Kotlin BLE |
 | 📋 **Weekly Sales Meeting Audit** *(private client work)* | One team meeting recording becomes a **performance & commitment report per sales rep**; scores in-charge training item by item, with the exact quotes behind every finding | Gemini (Vertex AI) · Flask · pandas · Docker |
 | 👥 **Sales Workforce Assessment** *(private client work)* | AI scoring for **hiring, training and field audits**: Bengali interviews, sales calls and voice notes transcribed to English and scored against structured rubrics | Gemini (Vertex AI) · GCS · Google Drive API · Flask |
